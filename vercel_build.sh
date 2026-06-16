@@ -1,0 +1,12 @@
+#!/bin/bash
+
+# Download Flutter
+if [ ! -d "flutter" ]; then
+  git clone https://github.com/flutter/flutter.git -b stable
+fi
+
+export PATH="$PATH:`pwd`/flutter/bin"
+
+# Build Web App
+flutter pub get
+flutter build web --release
