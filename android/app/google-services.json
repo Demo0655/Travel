@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "286273858672",
+    "project_id": "travel-management-system-87a28",
+    "storage_bucket": "travel-management-system-87a28.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:286273858672:android:697976dae764a4bd6bd8b5",
+        "android_client_info": {
+          "package_name": "com.example.travel_booking_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "286273858672-eqd0os9l378umai82r3cpl6o1b8qvfuv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpASAj74t6nb0MijnDdGhsddD-3mmkjLM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "286273858672-eqd0os9l378umai82r3cpl6o1b8qvfuv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
